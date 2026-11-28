@@ -1,0 +1,139 @@
+{
+  "rosters": {
+    "river": {
+      "v1": [
+        [
+          1,
+          "S-11",
+          "contact-a"
+        ],
+        [
+          2,
+          "S-12",
+          "contact-b"
+        ]
+      ],
+      "v2": [
+        [
+          1,
+          "S-11",
+          "contact-a"
+        ],
+        [
+          2,
+          "S-13",
+          "contact-c"
+        ]
+      ]
+    }
+  },
+  "fields": {
+    "normal": [
+      "page",
+      "alias"
+    ],
+    "emergency": [
+      "page",
+      "alias",
+      "contact"
+    ]
+  },
+  "stations": {
+    "desk": {
+      "privateRelease": true,
+      "wasteReceipt": true
+    },
+    "hall": {
+      "privateRelease": false,
+      "wasteReceipt": false
+    }
+  },
+  "handoffs": [
+    [
+      1,
+      "river",
+      "teacher-a"
+    ],
+    [
+      18,
+      "river",
+      "teacher-b"
+    ]
+  ],
+  "jobs": [
+    [
+      "desk",
+      "j5",
+      "river",
+      "v1",
+      "emergency",
+      "teacher-a"
+    ]
+  ],
+  "receipts": [
+    [
+      5,
+      "desk",
+      "j5",
+      [
+        1,
+        2
+      ],
+      "received"
+    ],
+    [
+      8,
+      "desk",
+      "j5",
+      [
+        1
+      ],
+      "taken"
+    ],
+    [
+      12,
+      "desk",
+      "j5",
+      [
+        2
+      ],
+      "unknown"
+    ],
+    [
+      22,
+      "desk",
+      "j5",
+      [
+        2
+      ],
+      "printed"
+    ]
+  ],
+  "requests": [
+    [
+      20,
+      "teacher-b",
+      "river",
+      "v2",
+      "normal",
+      "hall"
+    ],
+    [
+      21,
+      "teacher-b",
+      "river",
+      "v2",
+      "emergency",
+      "desk"
+    ]
+  ],
+  "restrictedFields": [
+    "contact"
+  ],
+  "rosterColumns": [
+    "page",
+    "alias",
+    "contact"
+  ],
+  "ordinaryPickup": "attended-counter"
+}
