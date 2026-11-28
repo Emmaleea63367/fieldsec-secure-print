@@ -10,6 +10,8 @@ rosters 给场次及各版的合成名册，并以 page 标出发出的逻辑页
 receipts 给时间、站号、作业号、已见的页段及 received/printed/taken/cancelled/unknown 状态。每条作业指令的编号在站内唯一。取件凭据由应用决定，历史命令映射仅用于解读旧回执。
 ordinaryPickup 是开放式柜台上仍须由现场老师核对的普通版交付。应急联络字段只允许交给升级批准过的收件方及能保密领取的站。
 
+rosterRevisions 的顺序是生效时刻、场次和版次。emergencyApprovals 依次为批准时刻、收件人、场次、版次、获准的联络字段、领取点和过期时刻。recovered 是当班人员已点收指定废页的证据。
+
 ## 本地读取
 
 使用 Node.js 22.23.4，依赖 Node.js 自带模块。

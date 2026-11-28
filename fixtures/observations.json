@@ -107,6 +107,15 @@
         2
       ],
       "printed"
+    ],
+    [
+      25,
+      "desk",
+      "j5",
+      [
+        2
+      ],
+      "recovered"
     ]
   ],
   "requests": [
@@ -135,5 +144,41 @@
     "alias",
     "contact"
   ],
-  "ordinaryPickup": "attended-counter"
+  "ordinaryPickup": "attended-counter",
+  "emergencyApprovals": [
+    [
+      4,
+      "teacher-a",
+      "river",
+      "v1",
+      [
+        "contact"
+      ],
+      "desk",
+      26
+    ],
+    [
+      19,
+      "teacher-b",
+      "river",
+      "v2",
+      [
+        "contact"
+      ],
+      "desk",
+      28
+    ]
+  ],
+  "rosterRevisions": [
+    [
+      1,
+      "river",
+      "v1"
+    ],
+    [
+      17,
+      "river",
+      "v2"
+    ]
+  ]
 }
